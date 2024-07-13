@@ -1,35 +1,47 @@
-Threaded inserts
-All threaded inserts (especially the M2 threaded inserts) should be flush with the plastic, they should not stick out. Check the diameter of the CAD insert thread cups: sometimes they will not be firm enough and come out, example:
+# Threaded inserts
+Threaded inserts (especially the M2 threaded inserts) should be inserted with [special tips](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/) mounted on soldering irons so that the inserts are flush with the plastic.
+Tolerances of the threaded insert holes will depend on your 3D printer or printing company. The diameter of the CAD insert thread cups may need to be adapted so that the threaded inserts are firmly held in place and not coming out under stress (e.g., when attached to a tripod laterally), but not too tight so that they can be inserted well.
 
-Check the threaded inserts before inserting - some can be badly shaped and a screw will not go through.
+1. Insert all six ¼-20 UNC copper threads from outside:
 
-Insert all six ¼-20 UNC copper threads from outside:
+![image](https://github.com/user-attachments/assets/95b1a263-ff53-4a1d-9a65-b25fead618ea)
 
-Insert two M3 threads from the back of the backside, all the way down so that the screw head will be recessed:
+2. Insert two M3 threads from the back of the backside, all the way down so that the screw head will be recessed:
 
-And insert the remaining two M3 threaded inserts from the front of the frontside, all the way down so that the screw head will be recessed:
+![image](https://github.com/user-attachments/assets/ade6f041-162d-465b-b80e-b5c03d70d831)
 
-Insert the M2 threaded inserts.
-The two large ones are for the board holder in the front side:
+3. Insert the remaining two M3 threaded inserts from the front of the frontside, all the way down so that the screw head will be recessed:
 
-the four smaller ones for the switch module in the backside:
+![image](https://github.com/user-attachments/assets/23796d29-89af-4279-9cb6-ba040e79f786)
 
-Insert the large M12 x 0.5 threaded insert into the lens hole
+4. Insert the M2 threaded inserts, the two large ones are for the board holder in the front side:
 
-Window and wave guides
-Glue the transparent acrylic window (see screenshot above) inside the case with transparent epoxy glue. The glue needs to be all around the border, inside the groove, as this junction should be waterproof, however, do not put too much glue or paint on the inner window walls, otherwise our LED shield won't fit inside.
+![image](https://github.com/user-attachments/assets/f885afcb-8d84-4950-aa2e-d69f93cb0c0c)
+
+5. Insert the four smaller M2 threaded inserts for the switch module in the backside:
+
+![image](https://github.com/user-attachments/assets/14ede0c5-b783-4cc0-9976-29b493422521)
+
+6. Insert the large M12 x 0.5 threaded insert into the lens hole:
+
+![image](https://github.com/user-attachments/assets/e47979d6-99e0-48fe-b3c2-6d31a4359d10)
+
+# Window and wave guides
+Glue the transparent acrylic window (see screenshot above) inside the case with transparent epoxy glue. The glue needs to be all around the border, inside the groove, to be waterproof. Do not put too much glue or paint on the inner window walls, otherwise the LED shield won't fit inside.
 
 For the wave guides, first check that the 2 mm wave guides are not too long and do not prevent the openMV board IR LEDs to be fully inserted. The wave guide caps should fit tightly with the board's IR LEDs like this:
-
+![image](https://github.com/user-attachments/assets/cb848171-f50d-4aec-a593-239170776793)
 
 Then, put a little bit of epoxy glue around the inner end of the wave guides and insert them into the wave guide holes:
 
-Closing mechanism
+![image](https://github.com/user-attachments/assets/477d4673-b2b5-4d6d-aeba-4741994a831a)
+
+# Closing mechanism
 File the ends of the stainless steel rod to remove sharp edges and push it through the front- and backside hinge.
 
-Glue the rubber silicone gasket into the backside's groove to waterproof the box. Close the box with the M3 screws to check the box closes properly.
+Glue the rubber silicone gasket into the backside's groove to waterproof the box. Close the box with the M3 screws to check that the box closes properly.
 
-Main and switch PCB
+# Main and switch PCB
 Unscrew the sensor board from the openMV H7+ board to unscrew and remove the lens mount (we do not need it). Place the sensor board back onto the main board and screw it into the inner frontside with two long M2 screws. Check that the LED wave guide tube caps are in close contact with the board and that the sensor board is parallel to the case:
 
 Place the rubber boot into the switch chamber. Unfortunately, the seller could not provide us with a thick enough rubber boot, so we need to apply silicone glue after inserting the blue rubber boots:
