@@ -32,6 +32,6 @@ Transparent acrylic window, 27 x 36 x 2mm
 
 Stainless steel rod for hinge, 2.5mm diameter, 90mm long
 
-Cylindrical rubber, 30 cm (3.2 mm in diameter in our case, but may need to be adapted depending on the firmness of your particular rubber) for rubber gasket
+Cylindrical rubber silicone, 30 cm (3.2 mm in diameter in our case, but may need to be adapted depending on the firmness of your particular material) for rubber gasket
 
 [openMV H7+ board](https://openmv.io/collections/cameras/products/openmv-cam-h7-plus?variant=31180638224478)
