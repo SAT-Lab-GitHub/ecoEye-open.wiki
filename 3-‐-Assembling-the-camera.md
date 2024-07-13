@@ -44,30 +44,32 @@ Insert the rubber silicone gasket into the backside's groove to waterproof the b
 # Main and switch PCB
 Unscrew the sensor board from the openMV H7+ board to unscrew and remove the lens mount (we do not need it). Place the sensor board back onto the main board and screw it into the inner frontside with two long M2 screws. Check that the LED wave guide tube caps are in close contact with the board and that the sensor board is parallel to the case (see photograph above)
 
-Place the rubber boot into the switch chamber.
+Place the rubber boot into the switch chamber and screw the switch board into its chamber with 4 short M2 screws (an elbow screwdriver can help):
 
-Try to put the silicone glue around the border of the button chamber, not inside the rubber boot (on the picture above I did a bad job).
-After the glue dried, screw the switch board into its chamber with 4 short M2 screws:
+![image](https://github.com/user-attachments/assets/cc89c198-6c1e-4d50-85dc-5ac56c1b48bf)
 
 The switch board presses against the rubber boot to waterproof the box at this junction.
 
-USB connectors
+# USB connectors
 Screw in the USB waterproof connector, connect it with the USB cable and then through it, to the main board. Note that the rubber ring must be inside the case.
 Inner view:
 
+![image](https://github.com/user-attachments/assets/e7d21ad6-f396-4bba-a3d4-9c5c310b0f89)
+
 Outer view:
 
-Connect the USB cable with the board.
-Battery compartment
+![image](https://github.com/user-attachments/assets/eb494589-1d99-40f5-9699-ecd01f6d4c2f)
+
+
+# Battery compartment
 The battery connectors must be soldered to the PH2.0 wires like this:
 
-Unfortunately, the company that fabricated the switch (see photo below) did not orient the connectors as desired, so we need to switch the orientation of the female PH2.0 connector (above) by swapping the wires.
-The wires must be ~7 cm long (I cannot confirm the exact length because we do not have the switches yet). Remove 3-4 mm of the end of the wires' sheath, and insert them into the holes at the side of the connectors, from the back. The sheath of the wires must be close to the hole, so that the back of the connector will press gainst the sheath and not the wire strands (see example below: red wire). The wire strands that come out from the front of the connector must be soldered with a soldering iron and a bit of soldering tin.
+![image](https://github.com/user-attachments/assets/8dc4440a-fb49-4745-8de6-6673e802e33e)
 
-Then, insert the battery connectors into the pockets at the top and bottom of the battery compartment:
+Wires must be ~7 cm long. Remove 3-4 mm of the end of the wires' sheath, and insert them into the holes at the side of the connectors, from the back. The sheath of the wires must be close to the hole, so that the back of the connector will press against the sheath and not the wire strands. The wire strands that come out from the front of the connector must be soldered with a soldering iron and a bit of soldering tin.
 
-Note: disregard the wires in the picture above!
-The switches that we will obtain from the PCBway company are like this:
+Then, insert the battery connectors into the pockets at the top and bottom of the battery compartment. Example for upper connector:
 
-Unfortunately, the company did not orient the connectors as desired, so we need to switch the orientation of the female PH2.0 connector by swapping the wires. After this, connect the switch with the PH2.0 connectors so that red goes on red, black on black, and insert the
-Cut ribbons of 26 cm length and insert them into the ribbon lugs (see photo above), tie the ends with knots.
+![image](https://github.com/user-attachments/assets/4ab283a8-0b74-4b5a-8b3c-534c4d4f5627)
+
+Cut ribbons of 26 cm length and insert them into the ribbon lugs (see photo above), tie the ends with knots so they don't slip out.
