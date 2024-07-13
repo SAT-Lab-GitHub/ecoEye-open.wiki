@@ -1,0 +1,1 @@
+Welcome to the ecoEye embedded vision camera Wiki, which will assist you in building your own camera.
