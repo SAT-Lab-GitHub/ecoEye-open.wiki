@@ -22,7 +22,7 @@ Switch assembly
 * Switch PCB (order from PCB assembly company based on V49 CAD file)
 * female 2-pin PH2.0 connector with 10 cm wires
 * male 2-pin PH2.0 connector with 2 cm wires
-* rubber boot (M073, can be obtained [here](https://item.taobao.com/item.htm?spm=a1z0d.6639537.1997196601.467.46917484hfNoET&id=646393706641))
+* round rubber boot with rectangular base: 12 x 11 mm, 2 mm thick (such as M073, can be obtained [here](https://item.taobao.com/item.htm?spm=a1z0d.6639537.1997196601.467.46917484hfNoET&id=646393706641))
 
 USB connections
 * micro USB elbow cable (such as V8UP-V8RI found [here](https://detail.tmall.com/item.htm?id=622225358838&spm=a1z09.2.0.0.67002e8d3tkPXi&_u=d209je77825086&sku_properties=1627207:8557853152))
