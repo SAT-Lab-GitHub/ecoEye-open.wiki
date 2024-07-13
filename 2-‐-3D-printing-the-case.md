@@ -1,3 +1,5 @@
+The case can be built with a 3D printer using the CAD file for the V49 case version found on the repository.
+
 The case material must be entirely opaque to result in a proper "camera obscura". A flashlight can be used to shine light through it and check the transparency of the case walls.
 
 We used ABS UV-hardened resin.
