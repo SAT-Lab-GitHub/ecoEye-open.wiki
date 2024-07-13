@@ -39,12 +39,12 @@ Then, put a little bit of epoxy glue around the inner end of the wave guides and
 # Closing mechanism
 File the ends of the stainless steel rod to remove sharp edges and push it through the front- and backside hinge.
 
-Glue the rubber silicone gasket into the backside's groove to waterproof the box. Close the box with the M3 screws to check that the box closes properly.
+Insert the rubber silicone gasket into the backside's groove to waterproof the box. Close the box with the M3 screws to check that it closes properly.
 
 # Main and switch PCB
-Unscrew the sensor board from the openMV H7+ board to unscrew and remove the lens mount (we do not need it). Place the sensor board back onto the main board and screw it into the inner frontside with two long M2 screws. Check that the LED wave guide tube caps are in close contact with the board and that the sensor board is parallel to the case:
+Unscrew the sensor board from the openMV H7+ board to unscrew and remove the lens mount (we do not need it). Place the sensor board back onto the main board and screw it into the inner frontside with two long M2 screws. Check that the LED wave guide tube caps are in close contact with the board and that the sensor board is parallel to the case (see photograph above)
 
-Place the rubber boot into the switch chamber. Unfortunately, the seller could not provide us with a thick enough rubber boot, so we need to apply silicone glue after inserting the blue rubber boots:
+Place the rubber boot into the switch chamber.
 
 Try to put the silicone glue around the border of the button chamber, not inside the rubber boot (on the picture above I did a bad job).
 After the glue dried, screw the switch board into its chamber with 4 short M2 screws:
