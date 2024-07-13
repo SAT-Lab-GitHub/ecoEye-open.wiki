@@ -34,4 +34,6 @@ Stainless steel rod for hinge, 2.5mm diameter, 90mm long
 
 Cylindrical rubber silicone, 30 cm (3.2 mm in diameter in our case, but may need to be adapted depending on the firmness of your particular material) for rubber gasket
 
+Thin cloth ribbon, 26 cm long, 5mm wide
+
 [openMV H7+ board](https://openmv.io/collections/cameras/products/openmv-cam-h7-plus?variant=31180638224478)
