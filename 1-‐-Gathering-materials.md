@@ -1,5 +1,3 @@
-We need the following [components](https://docs.google.com/spreadsheets/u/0/d/1ekUgtnRX8QP0vVPld9y5W7ZrAHmgnMRLg7cqRsJx8Ro/edit) for one case:
-
 Threaded inserts:
 * 4 ✕ M3 (5mm length, 5.3mm outer diameter)
 * 4 ✕ M2 (4mm length, 3.5mm outer diameter)
@@ -23,11 +21,13 @@ Battery compartment
 * 186500 3-cell parallel connectors
 * female 2-pin PH2.0 connectors with wires, 20cm
 
-openMV H7+ board
+[openMV H7+ board](https://openmv.io/collections/cameras/products/openmv-cam-h7-plus?variant=31180638224478)
 
-Switch
-* Switch PCB
-* rubber boot
+Switch assembly
+* Switch PCB (order from PCB assembly company based on V49 CAD file)
+* 10 cm long wires ending with female PH2.0 2-pole connector
+* 2 cm long wires ending with male PH2.0 2-pole connector
+* rubber boot (M073, can be obtained [here](https://item.taobao.com/item.htm?spm=a1z0d.6639537.1997196601.467.46917484hfNoET&id=646393706641))
 
 USB connections
 micro USB cable
