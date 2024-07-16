@@ -1,1 +1,1 @@
-Welcome to the ecoEye embedded vision camera Wiki, which will assist you in building your own camera.
+Welcome to the ecoEye embedded vision camera Wiki, which will assist you in building your own camera. Use the page navigation pane on the right to brwose the corresponding category.
