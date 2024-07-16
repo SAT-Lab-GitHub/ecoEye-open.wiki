@@ -1,41 +1,42 @@
 # Threaded inserts
-Threaded inserts (especially the M2 threaded inserts) should be inserted with [special tips](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/) mounted on soldering irons so that the inserts are flush with the plastic.
+Threaded inserts (especially the M2 threaded inserts) should be melt-inserted with [special tips](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/) mounted on soldering irons until the inserts are flush with the plastic.
 Tolerances of the threaded insert holes will depend on your 3D printer or printing company. The diameter of the CAD insert thread cups may need to be adapted so that the threaded inserts are firmly held in place and not coming out under stress (e.g., when attached to a tripod laterally), but not too tight so that they can be inserted well.
 
 1. Insert all six ¼-20 UNC copper threads from outside:
 
-![image](https://github.com/user-attachments/assets/95b1a263-ff53-4a1d-9a65-b25fead618ea)
+![image](https://github.com/user-attachments/assets/9a55ad09-70f2-4d64-84f6-16d32f767676)
 
 2. Insert two M3 threads from the back of the backside, all the way down so that the screw head will be recessed:
 
-![image](https://github.com/user-attachments/assets/ade6f041-162d-465b-b80e-b5c03d70d831)
+![image](https://github.com/user-attachments/assets/36fd875c-64b0-4d3d-b2cf-c95e4f76865d)
 
 3. Insert the remaining two M3 threaded inserts from the front of the frontside, all the way down so that the screw head will be recessed:
 
-![image](https://github.com/user-attachments/assets/23796d29-89af-4279-9cb6-ba040e79f786)
+![image](https://github.com/user-attachments/assets/5b34fbcf-5f7c-4962-a55e-37f48639e447)
 
-4. Insert the M2 threaded inserts, the two large ones are for the board holder in the front side:
+4. Insert the two longer M2 threaded inserts into the main board holder in the frontside:
 
-![image](https://github.com/user-attachments/assets/f885afcb-8d84-4950-aa2e-d69f93cb0c0c)
+![image](https://github.com/user-attachments/assets/6f6710cd-2558-4128-bac4-47ebb0201884)
 
-5. Insert the four smaller M2 threaded inserts for the switch module in the backside:
+5. Insert the four smaller M2 threaded inserts into the switch holder in the backside:
 
-![image](https://github.com/user-attachments/assets/14ede0c5-b783-4cc0-9976-29b493422521)
+![image](https://github.com/user-attachments/assets/aff4d4bf-3258-476e-9338-caf56361005c)
 
 6. Insert the large M12 x 0.5 threaded insert into the lens hole:
 
-![image](https://github.com/user-attachments/assets/e47979d6-99e0-48fe-b3c2-6d31a4359d10)
+![image](https://github.com/user-attachments/assets/ee0a4509-606e-4ca4-92c0-70e2f06efdb1)
 
 # Window and wave guides
 Glue the transparent acrylic window (see screenshot above) inside the case with transparent epoxy glue. The glue needs to be all around the border, inside the groove, to be waterproof. Do not put too much glue or paint on the inner window walls, otherwise the LED shield won't fit inside.
 
 For the wave guides, first check that the 2 mm wave guides are not too long and do not prevent the openMV board IR LEDs to be fully inserted. The wave guide caps should fit tightly with the board's IR LEDs like this:
+
 ![image](https://github.com/user-attachments/assets/cb848171-f50d-4aec-a593-239170776793)
 
-Then, put a little bit of epoxy glue around the inner end of the wave guides and insert them into the wave guide holes:
+Then, put a little bit of epoxy glue around the inner end of the wave guides and insert them into the wave guide holes (see screenshot above).
 
-![image](https://github.com/user-attachments/assets/477d4673-b2b5-4d6d-aeba-4741994a831a)
-
+If you intend to use the onboard IR LEDs for illuminating objects close-up at night, the sensor board can be shielded with an aluminum foil as 
+near-infrared will go through the PCB and the case material and paint and thus add a diffuse reddish color to your images which considerably diminishes the image quality. It is a delicate process as aluminum is conducive: it should not be in contact with the PCB to avoid short circuits. It is best to place it around the wave guide holder tube and caps.
 # Closing mechanism
 File the ends of the stainless steel rod to remove sharp edges and push it through the front- and backside hinge.
 
