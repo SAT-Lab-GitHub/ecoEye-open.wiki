@@ -25,5 +25,5 @@ The latest prices listed here are from August 2024. Components availability and 
 |21|Rubber silicone|1|cylindrical cross-section, 30 cm length (3.2 mm diameter but may need to be adapted depending on firmness of your particular material)|[US](https://www.mcmaster.com/5229T51/)|1.44 USD/foot|
 |22|Silicone rubber O-ring|1|11mm inner diameter, 13mm outer diameter|[US](https://www.mcmaster.com/9557K465)|0.14 USD|
 |23|Thin cloth ribbon|1|26 cm length, 5mm wide|textile stores||
-|24|ABS UV-hardened resin case|1||order from 3D-printing service using CAD file|20 EUR (Chinese market, 2022)
+|24|ABS UV-hardened resin case|1||order from 3D-printing service using CAD file|20 EUR (Chinese market, 2022)|opaque material or opaque paint must be used|
 |25|openMV H7+ board|1||[official](https://openmv.io/products/openmv-cam-h7-plus)|80 USD|
