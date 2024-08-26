@@ -1,4 +1,4 @@
-# Physical tests
+# Hardware tests
 ## Power
 Check the proper insertion and removal of the batteries. When batteries are inserted, check that the board turns on when pressing the switch (the LED lights up) and off. If the camera does not turn on, swap, hold or fix different parts of the circuit to determine the location of the broken power circuit.
 An LED reference guide can be found in the repository root. It explains the meaning of the firmware-coded LED signals emitted by the openMV H7+ board.
@@ -16,7 +16,7 @@ Use a tripod to test all 6 ¼-20 UNC threaded inserts: screw the tripod until fu
 ## Image
 Switch to live view (MODE = 0) to take pictures at 1 second exposure duration and no gain with the cover on the lens cap to check whether any light leaks into the camera. Repeat while activating the built-in infrared LEDs to check for internal leaks. The resulting picture should be dark if no leakage occurs. Pictures can be saved from the OpenMV IDE with a right-click on the preview pane.
 
-# Troubleshooting
+# Software troubleshooting
 
 ## Automated fail-safes
 Most bugs are caused by wrong user settings, and several automated checks will inform the users with messages in the openMV IDE about the most common failure causes:
