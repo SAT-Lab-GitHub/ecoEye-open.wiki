@@ -26,27 +26,27 @@ Tolerances of the threaded insert holes will depend on your 3D printer or printi
 
 ![image](https://github.com/user-attachments/assets/ee0a4509-606e-4ca4-92c0-70e2f06efdb1)
 
-# Window and wave guides
+# Window and LED light pipes
 Glue the transparent acrylic window (see screenshot above) inside the case with transparent epoxy glue. The glue needs to be all around the border, inside the groove, to be waterproof. Do not put too much glue or paint on the inner window walls, otherwise the LED shield won't fit inside.
 
-For the wave guides, first check that the 2 mm wave guides are not too long and do not prevent the openMV board IR LEDs to be fully inserted. The wave guide caps should fit tightly with the board's IR LEDs like this:
+For the LED light pipes, first check that the 2 mm light pipes are not too long and do not prevent the openMV board IR LEDs to be fully inserted. The light pipe ends should fit tightly with the board's IR LEDs like this:
 
 ![image](https://github.com/user-attachments/assets/cb848171-f50d-4aec-a593-239170776793)
 
-Then, put a little bit of epoxy glue around the inner end of the wave guides and insert them into the wave guide holes (see screenshot above).
+Then, put a little bit of epoxy glue around the inner end of the light pipes and insert them into the light pipe holes (see screenshot above).
 
 **Note: **If you intend to use the onboard IR LEDs for illuminating objects close-up at night, the sensor board can be shielded with an aluminum foil as 
-near-infrared will go through the PCB and the case material and paint and thus add a diffuse reddish color to your images which considerably diminishes the image quality. It is a delicate process as aluminum is conducive: it should not be in contact with the PCB to avoid short circuits. It is best to place it around the wave guide holder tube and caps.
+near-infrared will go through the PCB and the case material and paint and thus add a diffuse reddish color to your images which considerably diminishes the image quality. It is a delicate process as aluminum is conducive: it should not be in contact with the PCB to avoid short circuits. It is best to place it around the light pipe holder tube and caps.
 
 # Closing mechanism
-File the ends of the stainless steel rod to remove sharp edges and push it through the front- and backside hinge.
+File the ends of the stainless steel shaft to remove sharp edges and push it through the front- and backside hinge.
 
 Insert the rubber silicone gasket into the backside's groove to waterproof the box. Close the box with the M3 screws to check that it closes properly. The diameter of the gasket will depend on your material's firmness.
 
 # Main and switch PCB
-Unscrew the sensor board from the openMV H7+ board to unscrew and remove the lens mount (we do not need it). Place the sensor board back onto the main board and screw it into the case's inner frontside with two long, partially threaded M2 screws. The partial thread allows the board to be flush and parallel to the case, which avoids light leakage and unsharp images due to a tilted optical axis. Check that the LED wave guide tube caps are in close contact with the board and that the sensor board is parallel to the case (see photograph above)
+Unscrew the sensor board from the openMV H7+ board to unscrew and remove the lens mount (we do not need it). Place the sensor board back onto the main board and screw it into the case's inner frontside with two long, captive M2 screws. The partial thread allows the board to be flush and parallel to the case, which avoids light leakage and unsharp images due to a tilted optical axis. Check that the LED light pipe inner ends are in close contact with the board and that the sensor board is parallel to the case (see photograph above)
 
-Place the rubber boot into the switch chamber and screw the switch board into its chamber with 4 short M2 screws (an elbow screwdriver can help). The switch board presses against the rubber boot to waterproof the box at this junction.
+Place the rubber switch cover into the switch chamber and screw the switch board into its chamber with 4 short M2 screws (an elbow screwdriver can help). The switch board presses against the rubber switch cover to waterproof the box at this junction.
 
 # USB connectors
 Screw in the USB waterproof connector, connect it with the USB cable and then through it, to the main board. Note that the rubber ring must be inside the case.
