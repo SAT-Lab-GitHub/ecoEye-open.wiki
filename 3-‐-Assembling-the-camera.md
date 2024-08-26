@@ -1,3 +1,10 @@
+# Case preparation
+
+The case material must be entirely opaque to result in a proper "camera obscura". A flashlight can be used to shine light through it and check the transparency of the case walls. If the material is not opaque, it must be painted as follows:
+- holes (for threaded inserts and wave guides) need to be plugged (with a screw or plasticine) so that no paint gets inside
+- spray a black paint layer
+- the outside of the case can be sprayed with a less dark color so it does not warm up too much in the sun (depending on your sampling location).
+
 # Threaded inserts
 Threaded inserts (especially the M2 threaded inserts) should be melt-inserted with [special tips](https://hackaday.com/2019/02/28/threading-3d-printed-parts-how-to-use-heat-set-inserts/) mounted on soldering irons until the inserts are flush with the plastic.
 Tolerances of the threaded insert holes will depend on your 3D printer or printing company. The diameter of the CAD insert thread cups may need to be adapted so that the threaded inserts are firmly held in place and not coming out under stress (e.g., when attached to a tripod laterally), but not too tight so that they can be inserted well.
