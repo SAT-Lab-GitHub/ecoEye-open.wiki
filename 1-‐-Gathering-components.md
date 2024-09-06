@@ -8,7 +8,7 @@ The latest prices listed here are from August 2024. Components availability and 
 |4|¼''-20 UNC threaded inserts|6|6mm length, 8mm outer diameter|[original](https://detail.tmall.com/item.htm?id=599097087358&spm=a1z09.2.0.0.67002e8dTQofli&_u=h209je7782aac0&skuId=4176549105927)|3 RMB|
 |5|M12 threaded insert|1|7mm length, 14mm outer diameter, 0.5mm thread pitch|[original](https://detail.tmall.com/item.htm?id=608914382356&spm=a1z09.2.0.0.67002e8dZ3K9E5&_u=r209je77826cc8)|1.2 RMD|custom-made|
 |6|M2 screws (short)|4|5mm length|[original](https://detail.tmall.com/item.htm?id=618957506870&spm=a1z09.2.0.0.67002e8dOmpnSE&_u=n209je7782466a), [US](https://www.mcmaster.com/92095A452/)|0.05 RMB, 0.26 USD|
-|7|M2 screws (long)|2|12mm length, captive screws|[original](), [US](https://www.mcmaster.com/95966A723/)|0.1 RMB, 1.22 USD|US source has screws that may be two mm too short|
+|7|M2 captive screws|2|12mm length|[original](), [US](https://www.mcmaster.com/95966A723/)|0.1 RMB, 1.22 USD|US source has screws that may be two mm too short|
 |8|M3 captive screws|2|16mm length|[original](https://detail.tmall.com/item.htm?id=644092936856&spm=a1z09.2.0.0.7e002e8d27lk0g&_u=m209je778297de), [US](https://www.mcmaster.com/95966A685/)|0.53 RMB, 6.12 USD|
 |9|LED light pipe (wide)|1|3mm diameter 14.3mm length|[original](https://item.taobao.com/item.htm?spm=a1z0d.6639537.1997196601.601.46917484hfNoET&id=600622837823), [US](https://vcclite.com/product/lfb100ctp/)|0.25 RMB, on request|
 |10|LED light pipe (narrow)|2|2mm diameter, 17.8mm length|[original](https://item.taobao.com/item.htm?spm=a1z0d.6639537.1997196601.564.46917484hfNoET&id=576955858313)|0.9 RMB|
