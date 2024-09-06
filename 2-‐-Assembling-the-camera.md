@@ -1,7 +1,7 @@
 # Case preparation
 
 The case material must be entirely opaque to result in a proper "camera obscura". A flashlight can be used to shine light through it and check the transparency of the case walls. If the material is not opaque, it must be painted as follows:
-- holes (for threaded inserts and wave guides) need to be plugged (with a screw or plasticine) so that no paint gets inside
+- holes (for threaded inserts and wave guides) need to be plugged (with a screw or plasticine) so that no paint clogs them
 - spray a black paint layer
 - the outside of the case can be sprayed with a less dark color so it does not warm up too much in the sun (depending on your sampling location).
 
@@ -42,7 +42,7 @@ For the LED light pipes, first check that the 2 mm light pipes are not too long 
 
 Then, put a little bit of epoxy glue around the inner end of the light pipes and insert them into the light pipe holes (see screenshot above).
 
-**Note: **If you intend to use the onboard IR LEDs for illuminating objects close-up at night, the sensor board can be shielded with an aluminum foil as 
+**Note:** If you intend to use the onboard IR LEDs for illuminating objects close-up at night, the sensor board can be shielded with an aluminum foil as 
 near-infrared will go through the PCB and the case material and paint and thus add a diffuse reddish color to your images which considerably diminishes the image quality. It is a delicate process as aluminum is conducive: it should not be in contact with the PCB to avoid short circuits. It is best to place it around the light pipe holder tube and caps.
 
 # Closing mechanism
@@ -51,7 +51,7 @@ File the ends of the stainless steel shaft to remove sharp edges and push it thr
 Insert the rubber silicone gasket into the backside's groove to waterproof the box. Close the box with the M3 screws to check that it closes properly. The diameter of the gasket will depend on your material's firmness.
 
 # Main and switch PCB
-Unscrew the sensor board from the openMV H7+ board to unscrew and remove the lens mount (we do not need it). Place the sensor board back onto the main board and screw it into the case's inner frontside with two long, captive M2 screws. The partial thread allows the board to be flush and parallel to the case, which avoids light leakage and unsharp images due to a tilted optical axis. Check that the LED light pipe inner ends are in close contact with the board and that the sensor board is parallel to the case (see photograph above)
+Unscrew the sensor board from the openMV H7+ board to unscrew and remove the lens mount (we do not need it). Place the sensor board back onto the main board and screw it into the case's inner frontside with two long, captive M2 screws. The partial thread allows the board to be flush and parallel to the case, which avoids light leakage and unsharp images due to a tilted optical axis. Check that the LED light pipe inner ends are in close contact with the board and that the sensor board is parallel to the case (see photograph above).
 
 Place the rubber switch cover into the switch chamber and screw the switch board into its chamber with 4 short M2 screws (an elbow screwdriver can help). The switch board presses against the rubber switch cover to waterproof the box at this junction.
 
